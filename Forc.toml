@@ -1,0 +1,7 @@
+[project]
+authors = ["the-first-elder"]
+entry = "main.sw"
+license = "Apache-2.0"
+name = "first_class"
+
+[dependencies]
